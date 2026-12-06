@@ -2,60 +2,27 @@
   "name": "colors",
   "version": "0.1.0",
   "private": true,
-  "dependencies": {
-    "@testing-library/jest-dom": "^4.2.4",
-    "@testing-library/react": "^9.3.2",
-    "@testing-library/user-event": "^7.1.2",
-    "gh-pages": "^3.1.0",
-    "react": "^16.13.1",
-    "react-dom": "^16.13.1",
-    "react-icons": "^3.10.0",
-    "react-scripts": "3.4.1"
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
   },
+  "packageManager": "yarn@1.22.22",
+  "homepage": "https://swkeever.github.io/colors",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
-    "lint": "npx prettier --write . && npx eslint --fix src",
+    "start": "vite --port 3000",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test",
     "predeploy": "yarn build",
     "deploy": "gh-pages -d build"
   },
-  "eslintConfig": {
-    "extends": "react-app"
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+  "dependencies": {
+    "react": "^16.13.1",
+    "react-dom": "^16.13.1",
+    "react-icons": "^3.10.0"
   },
   "devDependencies": {
-    "eslint-config-airbnb": "^18.2.0",
-    "eslint-plugin-import": "^2.22.0",
-    "eslint-plugin-jsx-a11y": "^6.3.1",
-    "eslint-plugin-react": "^7.20.3",
-    "eslint-plugin-react-hooks": "^4.0.5",
-    "husky": ">=4",
-    "lint-staged": ">=10",
-    "prettier": "2.0.5",
-    "tailwindcss": "^1.4.6"
-  },
-  "husky": {
-    "hooks": {
-      "pre-commit": "lint-staged",
-      "pre-push": "yarn build && yarn deploy"
-    }
-  },
-  "lint-staged": {
-    "*.js": "eslint --cache --fix",
-    "*.{js,json,css,md,html}": "prettier --write"
-  },
-  "homepage": "https://swkeever.github.io/colors"
+    "gh-pages": "^6.3.0",
+    "vite": "8.4.1"
+  }
 }
